@@ -1,0 +1,7 @@
+terminal = "ghostty"
+fileManager = "dolphin"
+menu = "fuzzel"
+bar = "waybar"
+wallpaper = "hyprpaper"
+browser = "firefox"
+idlemgr = "hypridle"
