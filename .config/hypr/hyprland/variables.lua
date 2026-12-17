@@ -1,4 +1,4 @@
-terminal = "ghostty"
+terminal = "kitty"
 fileManager = "dolphin"
 menu = "fuzzel"
 bar = "waybar"
