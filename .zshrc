@@ -17,7 +17,6 @@ zstyle :compinstall filename '/home/anton/.zshrc'
 # Options
 setopt autocd
 
-
 # History
 HISTFILE=~/.histfile
 HISTSIZE=100000
