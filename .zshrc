@@ -40,6 +40,6 @@ export PATH="$PATH:$GEM_HOME/bin"
 
 alias rm="rm -I" # Ask before rm
 alias icat="kitten icat" # View images
-alias reload="source ~/.zshrc" # Reload zshconfig
-alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME' # For dotfiles
-alias grep='grep --color=auto' # Colorful grep
+alias config='/usr/bin/git --git-dir=$HOME/.cfg/ --work-tree=$HOME' # Dotfiles
+alias grep='grep --color=auto'
+alias ls='ls --color=auto'
