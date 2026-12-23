@@ -7,7 +7,7 @@ hl.monitor({
 })
 
 hl.monitor({
-	output = "DP-2",
+	output = "DP-3",
 	mode = "highrr",
 	position = "auto-right",
 	scale = 1,
